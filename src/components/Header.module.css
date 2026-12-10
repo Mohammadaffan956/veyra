@@ -1,0 +1,22 @@
+.header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+  height: var(--header-h); padding: 0 var(--edge);
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid var(--line); opacity: 0;
+}
+.logo { display: inline-flex; align-items: center; gap: calc(8 * var(--u)); font-size: calc(26 * var(--u)); line-height: 1; font-weight: 600; }
+.mark { width: calc(20 * var(--u)); height: calc(20 * var(--u)); border-radius: 50%; border: calc(4 * var(--u)) solid var(--blue); }
+.nav { display: flex; gap: calc(32 * var(--u)); }
+.link { font-size: var(--fs-nav); line-height: var(--lh-nav); transition: opacity var(--t-hover) var(--ease); }
+.link:hover { opacity: 0.6; }
+.cta {
+  display: inline-flex; align-items: center; height: calc(45 * var(--u)); padding: 0 calc(20 * var(--u));
+  border-radius: 99px; background: var(--blue); color: var(--white);
+  font-size: var(--fs-text); line-height: var(--lh-text); white-space: nowrap;
+  transition: transform var(--t-hover) var(--ease);
+}
+.cta:hover { transform: scale(1.03); }
+@media (max-width: 1023px) {
+  .nav { display: none; }
+  .cta { height: calc(40 * var(--u)); padding: 0 calc(16 * var(--u)); font-size: calc(16 * var(--u)); line-height: calc(19 * var(--u)); }
+}

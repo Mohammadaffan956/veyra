@@ -1,0 +1,9 @@
+.cursor {
+  position: fixed; left: 0; top: 0; z-index: 20; pointer-events: none;
+  width: calc(40 * var(--u)); height: calc(40 * var(--u)); border-radius: 50%;
+  background: var(--cursor-fill); box-shadow: inset 0 0 0 1px var(--cursor-edge);
+  --x: 50vw; --y: 50vh;
+  transform: translate(calc(var(--x) - 50%), calc(var(--y) - 50%));
+  opacity: 0; transition: opacity 200ms linear;
+}
+.cursor[data-visible="true"] { opacity: 1; }
